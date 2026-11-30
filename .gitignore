@@ -1,0 +1,16 @@
+# Réglages locaux et secrets : ne jamais les mettre dans le dépôt
+config.ini
+*.env
+.env
+
+# Données clients produites par le connecteur
+fec_extraits/
+*.csv
+
+# Journaux et fichiers techniques
+connecteur.log
+*.sauvegarde-*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
